@@ -8,33 +8,36 @@
 	- [Zend OPcache 7.0.3 for PHP 5.5 vc11 (32 bit)](http://dev.freshsite.pl/nc/php-accelerators/zend-opcache/download/zend-opcache-703-for-php-55-vc11.html)
 	- [Zend OPcache 7.0.3 for PHP 5.5 vc11 x64 (64 bit)](http://dev.freshsite.pl/nc/php-accelerators/zend-opcache/download/zend-opcache-703-for-php-55-vc11-x64.html)
 
-4. Copiar el ***dll*** del zip adjunto en la carpeta:
+4. Bajar el archivo auxiliar del repo:
+	- [archivos_extra.zip] (https://github.com/nlattessi/boletin-electronico/blob/master/extra/archivos_extra.zip)
+
+5. Copiar el ***dll*** del zip adjunto en la carpeta:
 	- `{donde_se_instalo_wamp}\bin\php\php5.5.12\zend_ext`
 	- con el nombre ***php_opcache.dll***
 
-5. Copiar el archivo ***php.ini*** del zip adjunto en estas 2 carpetas:
+6. Copiar el archivo ***php.ini*** del zip adjunto en estas 2 carpetas:
 	- `{donde_se_instalo_wamp}\bin\php\php5.5.12`
 	- `{donde_se_instalo_wamp}\bin\apache\apache2.4.9\bin`
 
-6. Crear la base ***boletin_electronico*** desde el ***phpmyadmin***
+7. Crear la base ***boletin_electronico*** desde el ***phpmyadmin***
 	- [http://localhost/phpmyadmin/](http://localhost/phpmyadmin/)
 
-7. Instalar ***git***
+8. Instalar ***git***
 	- [http://git-scm.com/download/win](http://git-scm.com/download/win)
 
-8. Bajarse el proyecto de ***Github*** en la carpeta:
+9. Bajarse el proyecto de ***Github*** en la carpeta:
 	- `{donde_se_instalo_wamp}/www`
 	- **Ejecutar:** `git clone https://github.com/nlattessi/boletin-electronico.git`
 
-9. Instalar ***composer*** (y aceptar que sume el binario al ***PATH***)
+10. Instalar ***composer*** (y aceptar que sume el binario al ***PATH***)
 	- [https://getcomposer.org/Composer-Setup.exe](https://getcomposer.org/Composer-Setup.exe)
 
-10. Ir a la carpeta del proyecto y ejecutar el update del ***composer***:
+11. Ir a la carpeta del proyecto y ejecutar el update del ***composer***:
 	- **En:** `{donde_se_instalo_wamp}/www/boletin-electronico`
 	- **Ejecutar:** `composer update`
 	- Cuando pida parametros (***"Some parameters are missing. Please provide them."***) completar segun el anexo ***Anexo 3: Datos Mysql***
 
-11. Validar la instalacion
+12. Validar la instalacion
 	- ***Ir a:*** [http://localhost/boletin-electronico/web/config.php](http://localhost/boletin-electronico/web/config.php)
 		- ver que diga ***"Your configuration looks good to run Symfony."***
 	- **Ir a:** [http://localhost/boletin-electronico/web/app_dev.php/_configurator/step/0](http://localhost/boletin-electronico/web/app_dev.php/_configurator/step/0)
@@ -61,4 +64,3 @@
 - mailer_password = (que quede ***vacio***, darle ***enter***)
 - locale = (que quede ***vacio***, darle ***enter***)
 - secret = (que quede ***vacio***, darle ***enter***)
-
