@@ -5,7 +5,7 @@ Jugando un poco con los comandos de creación de entidades desde la base.
     * Ejecutar: `php app/console generate:bundle --Namespace=Acme/boletinesBundle --format=yml`
 
 2. Después la introspección de la base:
-    * `php app/console doctrine:mapping:import --force boletinesBundle xml`
+    * `php app/console doctrine:mapping:import --force BoletinesBundle xml`
 
 3. Después estos dos para generar las entidades:
     * `php app/console doctrine:mapping:convert annotation ./src`
